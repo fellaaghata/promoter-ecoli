@@ -54,7 +54,7 @@ jupyter notebook promoter_ecoli_knn_vs_rf_rapi.ipynb
 
 | Anggota | Akun GitHub | Bagian yang dikerjakan |
 |---|---|---|
-| (isi nama) | @username | Langkah 0 sampai 3 (data, eksplorasi, encoding) |
+| (fella aghata) | @username | Langkah 0 sampai 3 (data, eksplorasi, encoding) |
 | (isi nama) | @username | Langkah 4 (evaluasi dasar) |
 | (isi nama) | @username | Langkah 5 dan 6 (tuning, uji signifikansi) |
 | (isi nama) | @username | Langkah 7 sampai 9 (confusion matrix, ROC, pengaruh k, feature importance) |
