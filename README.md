@@ -76,7 +76,7 @@ Catatan: jika folder `model/` (hasil Langkah 10 notebook) tidak ada, aplikasi me
 | (fella aghata putri zahwa) | @fellaaghata | Langkah 0 sampai 3 (data, eksplorasi, encoding) |
 | (Shabrina Nur Amalia Suci) | @shabrinanuramaliasuci23-hash | Langkah 4 (evaluasi dasar) |
 | (Khairina Nashita Salim) | @nananashitaa | Langkah 5 dan 6 (tuning, uji signifikansi) |
-| (Miftahul Jannah) | @miftatahjnh26-star | Langkah 7 sampai 9 (confusion matrix, ROC, pengaruh k, feature importance) |
+| (Miftahul Jannah) | @miftatahjnh26-star | Langkah 7 sampai 9 (Confusion matrix, ROC, pengaruh k, feature importance) |
 | (Dwi Gitaputri Nurul Ilmi Hi. Jainal ) | @dwigitaaa23-wq | Langkah 10 sampai 12, kesimpulan, README, dan slide |
 
 Kontribusi tiap anggota dapat dilihat pada riwayat commit dan tab **Insights > Contributors**.
