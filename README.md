@@ -29,15 +29,34 @@ Proyek ini membandingkan dua algoritma klasifikasi, **K-Nearest Neighbors (KNN)*
 ## Cara menjalankan (Google Colab)
 
 1. Buka https://colab.research.google.com
-2. Pilih **File > Upload notebook**, lalu unggah `promoter_ecoli_knn_vs_rf_rapi.ipynb`.
+2. Pilih **File > Upload notebook**, lalu unggah `promoter_ecoli.ipynb`.
 3. Pilih **Runtime > Run all**.
 
 Tidak perlu instal apa pun. Untuk menjalankan di komputer sendiri:
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook promoter_ecoli_knn_vs_rf_rapi.ipynb
+jupyter notebook promoter_ecoli.ipynb
 ```
+
+## Cara menjalankan aplikasi
+
+Aplikasi web (`app.py`, dibuat dengan Streamlit) menerima sekuens DNA 57 nukleotida lalu menampilkan prediksi KNN dan Random Forest beserta peluang promoter dan grafik posisi penting.
+
+1. Pastikan Python 3.9 atau lebih baru sudah terpasang.
+2. Unduh atau clone repositori ini, lalu buka terminal di dalam foldernya.
+3. Pasang pustaka:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Jalankan aplikasi:
+   ```bash
+   streamlit run app.py
+   ```
+5. Buka alamat yang muncul di terminal (biasanya http://localhost:8501).
+6. Tempel sekuens 57 huruf A/C/G/T (atau klik tombol contoh), lalu klik **Prediksi**.
+
+Catatan: jika folder `model/` (hasil Langkah 10 notebook) tidak ada, aplikasi melatih model sendiri dari data UCI saat pertama dijalankan, sehingga memerlukan koneksi internet dan beberapa detik.
 
 ## Ringkasan hasil (nested CV)
 
@@ -54,7 +73,7 @@ jupyter notebook promoter_ecoli_knn_vs_rf_rapi.ipynb
 
 | Anggota | Akun GitHub | Bagian yang dikerjakan |
 |---|---|---|
-| (fella aghata) | @username | Langkah 0 sampai 3 (data, eksplorasi, encoding) |
+| (isi nama) | @username | Langkah 0 sampai 3 (data, eksplorasi, encoding) |
 | (isi nama) | @username | Langkah 4 (evaluasi dasar) |
 | (isi nama) | @username | Langkah 5 dan 6 (tuning, uji signifikansi) |
 | (isi nama) | @username | Langkah 7 sampai 9 (confusion matrix, ROC, pengaruh k, feature importance) |
@@ -66,7 +85,8 @@ Kontribusi tiap anggota dapat dilihat pada riwayat commit dan tab **Insights > C
 
 ```
 .
-├── promoter_ecoli_knn_vs_rf_rapi.ipynb   # notebook utama
+├── promoter_ecoli.ipynb   # notebook analisis
+├── app.py                                # aplikasi web (Streamlit)
 ├── requirements.txt                      # daftar pustaka
 ├── README.md                             # dokumentasi ini
 └── .gitignore
